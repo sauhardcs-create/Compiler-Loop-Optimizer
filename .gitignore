@@ -1,0 +1,35 @@
+# Compiled binaries
+loop_optimizer
+*.exe
+*.out
+*.o
+*.obj
+
+# Generated Flex and Bison files
+lex.yy.c
+parser.tab.c
+parser.tab.h
+parser.output
+
+# Build directories
+build/
+bin/
+obj/
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.env
+# Additional compiled binaries
+test_runner
+fuzzer
